@@ -13,10 +13,10 @@ This repository contains Python scripts created to demonstrate my understanding 
 
 1.  Make sure you have Python installed on your machine.
 2.  Clone this repository to your local computer:
-    `git clone [your-repository-url]`
+    `git clone https://github.com/AugustineTheCreator/python-fundamentals-tasks.git`
 3.  Navigate to the project directory:
-    `cd [your-repository-name]`
-4.  Run the Python script from your terminal:
-    `python your_script_name.py`
+    `cd python-fundamentals-tasks`
+4.  Run the Python script from your terminal: eg
+    `python Variables.py`
 
 Feel free to explore the code to see how these fundamental concepts are implemented.
